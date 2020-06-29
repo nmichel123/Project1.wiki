@@ -1,13 +1,18 @@
 # Album Art Resources
 
-<link>
+* Discogs (Album Artwork)
+> https://www.discogs.com/developers
 
 <key>
 
 
-# Movie Stills Resources
+# Concert Media Resources
 
-https://www.moviestillsdb.com/
+* Youtube Video Downloader
+> https://rapidapi.com/collection/youtube-apis
+
+	
+
 
 <key>
 
