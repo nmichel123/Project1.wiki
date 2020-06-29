@@ -1,4 +1,4 @@
-#API Keys and Related Resources
+# API Keys and Related Resources
 
 ## Album Art Resources
 
